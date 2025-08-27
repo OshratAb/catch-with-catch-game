@@ -1,0 +1,49 @@
+
+        html, body {
+            height: 100%; /* גובה מלא של העמוד */
+            margin: 0; /* ביטול מרווחים ברירת מחדל */
+            font-family: Arial, sans-serif; /* גופן קריא */
+        }
+
+        body {
+            background-image: url(../images/Designer\ \(5\).jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed; 
+            color: white;
+            font-size: 200%;
+            display: flex;
+            justify-content: center; /* מרכז אופקית */
+            align-items: center; /* מרכז אנכית */
+            text-shadow:
+                2px 2px 0 green, /* צל ירוק קטן בצד ימין למעלה */
+                -1px -1px 0 green, /* צל ירוק קטן בצד שמאל למטה */
+                1px -1px 0 green, /* צל ירוק קטן בצד ימין למטה */
+                -1px 1px 0 green; /* צל ירוק קטן בצד שמאל למעלה */
+        }
+
+        .container {
+            text-align: center; /* ממרכז את התוכן בתוך הקונטיינר */
+        }
+
+        h1 {
+            margin: 0 0 20px 0; /* מרווח תחתון בלבד */
+        }
+
+        form {
+            width: 350px; /* רוחב הטופס */
+            padding: 20px;
+            border: 5px solid white;
+            border-radius: 8px; /* קצוות מעוגלים לטופס */
+            background: rgba(63, 99, 68, 0.5); /* רקע עם שקיפות כדי לשפר את קריאות הטקסט על התמונה */
+            display: inline-block; /* חשוב ליישר את הטופס במרכז הקונטיינר */
+        }
+
+        input, textarea, button {
+            margin: 10px 0;
+            padding: 10px;
+            border: 2px solid greenyellow;
+            border-radius: 5px; /* קצוות מעוגלים לשדות */
+            width: 100%; /* רוחב מלא לשדות בתוך הטופס */
+            box-sizing: border-box; /* כולל את השוליים והקווים בתוך הרוחב הכולל */
+        }

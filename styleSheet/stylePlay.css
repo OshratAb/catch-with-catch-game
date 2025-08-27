@@ -1,0 +1,191 @@
+html, body {
+    margin: 0;
+    margin-right: 0;
+    padding: 0;
+    height: 100%; 
+}
+
+body {
+    background-image:url(../images/path.png); 
+    background-color:rgb(98, 181, 15);
+    background-size: auto 240%;
+    background-repeat: no-repeat; 
+    background-attachment: scroll ;
+    min-height: 200vh; 
+}
+body {
+    margin: 0;
+    overflow: hidden;  /* Prevent scrollbars from appearing */
+}
+
+#character {
+    width: 50px;
+}
+
+.tree {
+    width: 80px;
+    height: 100px;
+}
+
+.verySmallDynami{
+    width: 40px;
+    height: 30px;
+}
+
+.oppositeSizeSmallDynami{
+    width: 50px;
+    height: 50px;
+}
+
+.smallAnimals{
+    width: 40px;
+    height: 50px;
+}
+
+.squareMediumDynami{
+    width: 50px;
+    height: 50px;
+}
+
+.mediumAnimals{
+    width: 50px;
+    height: 68px;
+}
+
+.bigDynami{
+    width: 200px;
+    height: 250px;
+}
+
+.pit {
+    width: 20px;
+}
+
+
+#ApearanceCntPit{
+    display: flex;
+    position: fixed;
+    color: rgb(198, 81, 81);
+}
+
+#circle{
+    width: 90px;
+    height: 90px;
+ 
+}
+
+
+.timer-container {
+    text-align:start;
+    font-size: 5em;
+    font-weight: bold;
+
+    
+}
+
+
+.modal {
+    display: none; /* התחל עם המודל נסתר */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: rgb(128, 244, 110);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    max-width: 400px;
+    margin: auto;
+}
+
+#retry-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#retry-button:hover {
+    background-color: #45a049;
+}
+
+.timer-container {
+    position: fixed; /* ממקם את המיכל במקום קבוע */
+    top: 15px; /* מרחק מהקצה העליון של הדף */
+    right: 100px; /* מרחק מהקצה הימני של הדף */
+    background-color: rgb(198, 81, 81);; /* צבע הרקע של המיכל */
+    color: #fff; /* צבע הטקסט של הטיימר */
+    border-radius: 10px; /* פינות מעוגלות */
+    padding: 10px 20px; /* ריפוד פנימי */
+    font-size: 24px; /* גודל הטקסט */
+    font-family: 'Arial', sans-serif; /* משפחת הפונט */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* צללית */
+    z-index: 1000; /* מבטיח שהטיימר יהיה מעל אלמנטים אחרים */
+    text-align: center; /* מיישר את הטקסט במרכז */
+}
+
+/* עיצוב לפסקה בתוך המיכל */
+#timer {
+    margin: 0; /* מסיר רווחים נוספים */
+}
+#victory-modal {
+    display: none; /* התחל עם המודל נסתר */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(33, 130, 38, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+.modal-content-victory {
+    background-color:rgb(128, 244, 110);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    max-width: 400px;
+    margin: auto;
+}
+
+#retry-button-victory {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#retry-button-victory:hover {
+    background-color: #45a049;
+}
+
+.modal, #victory-modal {
+    z-index: 1000; 
+}
+
+#game-container img {
+    z-index: 1; 
+}
+
+

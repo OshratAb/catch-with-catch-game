@@ -1,0 +1,46 @@
+ /* noExist.css */
+ body {
+    margin: 0;
+    overflow: hidden; /* למנוע גלילה */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:rgb(229, 229, 108);/* צבע רקע */
+    flex-direction: column; /* מיישר את התמונה, הכיתוב והכפתור למרכז בעמודה */
+}
+
+img{
+
+    width: 1px; /* גודל התמונה ההתחלתי */
+    animation: growImage 1s forwards; /* אנימציה להגדלת התמונה */
+}
+
+h1{
+    position: absolute;
+    color: red;
+    background-color: rgba(0, 0, 0, 0.7); /* רקע כהה עם שקיפות */
+    padding: 10px 20px;
+    border-radius: 10px;
+    z-index: 1; /* הצגת הכיתוב מעל התמונה */
+    opacity: 0; /* הכיתוב מוסתר בהתחלה */
+    animation: showMessage 1s 1s forwards; /* מציג את הכיתוב לאחר שהתמונה סיימה לגדול */
+}
+
+@keyframes growImage {
+    from {
+        width: 1%;
+    }
+    to {
+        width: 100%; /* גודל התמונה המקסימלי */
+    }
+}
+
+@keyframes showMessage {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
